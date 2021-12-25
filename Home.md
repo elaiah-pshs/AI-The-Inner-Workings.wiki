@@ -45,7 +45,7 @@ CSS variables are properties that store a CSS value. Once declared, they will no
 
 ### 5. CSS Relative Units
 ```css
-margin-left: 5%
+margin-left: 5%;
 margin-right: 5rem;
 width: 100vw;
 height: 50vh;
@@ -72,17 +72,7 @@ The CSS `calc()` function allows CSS to basically do math. You can use it to add
 
 <br>
 
-### 7. CSS `border-radius` Property
-```css
-hr {
-    border-radius: 3px;
-}
-```
-The CSS `border-radius` property curves the borders of an HTML element. The pixel value this property takes in represents the radius of the semicircles that will replace the corners of the element being targeted.
-
-<br>
-
-### 8. CSS `transition` Property
+### 7. CSS `transition` Property
 ```css
 main a:link, main a:visited {
     transition: color var(--transition-speed) ease;
@@ -94,7 +84,7 @@ There are a lot more ways to use this property than the one I showcased, but the
 
 <br>
 
-### 9. Pseudo-elements
+### 8. Pseudo-elements
 ```css
 body::-webkit-scrollbar {
     width: 0.5rem;
@@ -113,7 +103,7 @@ The targets of the three examples above are examples of pseudo-elements. Basical
 
 There are many more pseudo-elements out there. Here is a [list](https://www.w3schools.com/css/css_pseudo_elements.asp) of some more of them, care of W3Schools.
 
-### 10. CSS Media Queries
+### 9. CSS Media Queries
 ```css
 @media only screen and (max-width: 640px) {
     .navbar {
@@ -141,7 +131,7 @@ In the example above, the styles in the media query will only be applied when th
 
 <br>
 
-### 11. CSS Scrollbar Hiding
+### 10. CSS Scrollbar Hiding
 ```css
 body {
     -ms-overflow-style: none;   /* Internet Explorer 10+ */
@@ -156,7 +146,7 @@ There are several ways to hide scrollbars in CSS, but, depending on the browser,
 
 <br>
 
-### 12. CSS Minimum and Maximum Properties
+### 11. CSS Minimum and Maximum Properties
 ```css
 .nav-link img {
     width: 2rem;
@@ -168,17 +158,7 @@ There are CSS properties out there that allow you to set the minimum and maximum
 
 <br>
 
-### 13. CSS `:last-child` Pseudo-class
-```css
-.nav-item:last-child {
-    margin-top: auto;
-}
-```
-The CSS `:last-child` pseudo-class points to the last child of an element. In the example above (from `./css/navbar.css3`), the pseudo-class is used to put the last element of the navigation bar, the link to the sources site, at the very bottom of the viewport.
-
-<br>
-
-### 14. CSS `text-transform` Property
+### 12. CSS `text-transform` Property
 ```css
 .logo {
     text-transform: uppercase;
@@ -188,7 +168,7 @@ The CSS `text-transform` property simply states the casing of the text it styles
 
 <br>
 
-### 15. CSS `letter-spacing` Property
+### 13. CSS `letter-spacing` Property
 ```css
 .logo {
     /* Puts a space in between each character that is 0.3 times the width of the
@@ -200,7 +180,7 @@ The CSS `letter spacing` property modifies the space between each character in t
  
 <br>
 
-### 16. CSS `+` Selector
+### 14. CSS `+` Selector
 ```css
 .navbar:hover + div {
     width: 100vw;
