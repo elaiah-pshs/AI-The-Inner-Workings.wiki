@@ -13,6 +13,7 @@ There is a lot more to mardkown files, but I do not have enough time or space to
 ```css
 @import "navbar.css";
 @import "title.css";
+@import "cards.css"
 @import "footer.css";
 ```
 The CSS `@import` rule allows you to import a stylesheet into another stylesheet. In this website, I used it to compartmentalize my CSS code into multiple files in order to make code navigation and maintainance way easier.
