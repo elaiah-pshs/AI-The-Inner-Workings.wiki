@@ -1,4 +1,4 @@
-<h2>Contact me!</h2>
+<h1>Contact me!</h1>
 <p>Email:
     <a href="mailto:esasperin@gmail.com">esasperin@gmail.com</a>
 </p>
