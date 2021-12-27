@@ -1,3 +1,5 @@
+Listed below are all the CSS rules, properties, values, and other things I used in `navbar.css`. Please make sure to read all the previous pages first, as I may have also used some tricks from those pages in `navbar.css`.
+
 ### 1. CSS Minimum and Maximum Properties
 ```css
 .nav-link img {
