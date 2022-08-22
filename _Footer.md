@@ -8,4 +8,4 @@
 <p>Twitter:
     <a href="https://twitter.com/MedsPogi">@MedsPogi</a>
 </p>
-<p>Discord: Meds Pogi#6105</p>
+<p>Discord: medzz#6105</p>
